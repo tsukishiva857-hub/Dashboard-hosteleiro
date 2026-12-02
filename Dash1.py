@@ -11,7 +11,8 @@ import streamlit as st
 
 st.set_page_config(page_title="Port Alder Analytics", page_icon="🏨", layout="wide")
 
-VINHO, VINHO2, BEGE, ESCURO = "#6d1a36", "#a23b5c", "#c9a77c", "#3d0c1d"
+VINHO, VINHO2, BEGE, ESCURO = "#1f6f50", "#3fa27a", "#a8d5ba", "#0d3b2a"  # tons de verde
+FUNDO = "#eaf5ee"
 CORES = [VINHO, BEGE, VINHO2, ESCURO]
 MESES = ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez"]
 CATS = ["Econômico", "Conforto", "Superior", "Luxo"]
@@ -21,10 +22,11 @@ HOTEIS = ["Porto Velho Inn", "Alder Express", "Maré Alta", "Cais Central", "Jar
           "Orla Premium", "Ancoradouro", "Alder Palace", "Reserva Marina"]
 
 st.markdown(f"""<style>
+.stApp {{ background: {FUNDO}; }}
 h1, h2, h3 {{ color: {VINHO}; }}
-[data-testid="stSidebar"] {{ background: #f4ecdf; }}
+[data-testid="stSidebar"] {{ background: {BEGE}66; }}
+[data-testid="stMetricValue"] {{ color: {VINHO}; }}
 </style>""", unsafe_allow_html=True)
-
 
 # ---------------------------------------------------------------------------
 # DADOS  (sintéticos). Para usar o dataset do Kaggle, troque o conteúdo desta
